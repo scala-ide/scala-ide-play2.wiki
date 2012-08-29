@@ -1,24 +1,66 @@
-# Play Support for Scala IDE
+Documentation of Play Support for Scala IDE.
 
-## Route Editor
+# Route Editor
 
-# Play Support for Scala IDE
-### Features
-* **Syntax Highlighting**
+## Features
+### Syntax Highlighting
 
 Different Colors for
 
-1. HTTP method
-2. URI static part
-3. URI dynamic part
-4. Action package part
-5. Action class part
-6. Action method name part
-7. Action method arguments part
-8. Comments
+* HTTP method
+* URI static part
+* URI dynamic part
+* Action package part
+* Action class part
+* Action method name part
+* Action method arguments part
+* Comments
 
 ![Route Syntax Highlighting Preview](route_syntax_highlighting.png)
 
+### Preference Page
 Also it has preference page for syntax coloring.
 
 ![Route Preference Page Preview](route_preference.png)
+
+### Hyperlinking
+You can go to declaration of methods of the action part. It will be directed to the appropriate method, by getting the type of arguments.
+
+![Route Hyperlinking Preview](route_hyperlinking.png)
+
+# Template Editor
+
+## Features
+
+### Syntax Highlighting
+
+It provides different colors for these partitions of code:
+
+* HTML Tags: It provides different coloring for attributes, tag name, values, and string literals.
+* Scala Code: It provides different coloring for different tokens of scala.
+* Comment
+
+![Template Syntax Highlighting Preview](template_syntax_highlighting.png)
+
+### Error Representation
+
+It shows compilation errors, in two levels.
+
+* Compiling from template file into scala file.
+
+![Template Error Template Preview](template_error_template.png)
+* Compiling result scala file.
+
+![Template Error Scala Preview](template_error_scala.png)
+
+### Text Hover
+
+Whenever you go over each scala element, it will show you the type of that.
+
+![Template Text Hover Preview](template_hover.png)
+
+### Hyperlinking
+
+You can hyperlink to elements of another scala file. Hyperlinking for elements of another template file or java file is not supported for the moment.
+
+![Template Hyperlinking Preview](template_hyperlinking.png)
