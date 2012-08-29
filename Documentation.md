@@ -15,3 +15,5 @@ Different Colors for
 6. Action method name part
 7. Action method arguments part
 8. Comments
+
+![Route Syntax Highlighting Preview](/route_syntax_highlighting)
