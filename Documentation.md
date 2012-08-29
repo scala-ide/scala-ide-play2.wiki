@@ -1,5 +1,15 @@
-
 # Play Support for Scala IDE
 
 ## Route Editor
 
+### Features
+* **Syntax Highlighting**
+Different Colors for 
+1. HTTP method
+2. URI static part
+3. URI dynamic part
+4. Action package part
+5. Action class part
+6. Action method name part
+7. Action method arguments part
+8. Comments
