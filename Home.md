@@ -1,0 +1,1 @@
+Welcome to the scala-ide-play2 wiki!
