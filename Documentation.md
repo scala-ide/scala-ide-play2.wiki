@@ -4,7 +4,9 @@
 
 ### Features
 * **Syntax Highlighting**
-Different Colors for 
+
+Different Colors for
+
 1. HTTP method
 2. URI static part
 3. URI dynamic part
