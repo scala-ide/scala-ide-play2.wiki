@@ -2,6 +2,7 @@
 
 ## Route Editor
 
+# Play Support for Scala IDE
 ### Features
 * **Syntax Highlighting**
 
@@ -17,3 +18,7 @@ Different Colors for
 8. Comments
 
 ![Route Syntax Highlighting Preview](route_syntax_highlighting.png)
+
+Also it has preference page for syntax coloring.
+
+![Route Preference Page Preview](route_preference.png)
