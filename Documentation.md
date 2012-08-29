@@ -2,6 +2,7 @@
 
 ## Route Editor
 
+# Play Support for Scala IDE
 ### Features
 * **Syntax Highlighting**
 
