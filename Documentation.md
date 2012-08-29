@@ -64,3 +64,9 @@ Whenever you go over each scala element, it will show you the type of that.
 You can hyperlink to elements of another scala file. Hyperlinking for elements of another template file or java file is not supported for the moment.
 
 ![Template Hyperlinking Preview](template_hyperlinking.png)
+
+### Code Completion
+
+By using ctrl+space (command+space!) you can use code completion inside scala part of your code. You **cannot** use it rightly after '.' or '@'. So you have to enter at least one character of the desired method or class, in order to get the suggested ones.
+
+![Template Code Completion Preview](template_completion.png)
