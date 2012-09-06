@@ -1,1 +1,1 @@
-[Documentation page](Documentation)
+[Documentation page](wiki/Documentation)
