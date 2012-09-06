@@ -18,10 +18,19 @@ Different Colors for
 
 ![Route Syntax Highlighting Preview](route_syntax_highlighting.png)
 
-### Preference Page
 Also it has preference page for syntax coloring.
 
-![Route Preference Page Preview](route_preference.png)
+![Route Preference Page for Syntax Coloring Preview](route_preference.png)
+
+### Formatter
+
+You can use ctrl+shift+f (command+shift+f) to format your route file.
+
+![Route Formatter Preview](route_formatter.png)
+
+You can modify the spaces between columns in the corresponding preference page.
+
+![Route Preference Page for Formatter Preview](route_preference_formatter.png)
 
 ### Hyperlinking
 You can go to declaration of methods of the action part. It will be directed to the appropriate method, by getting the type of arguments.
@@ -41,6 +50,10 @@ It provides different colors for these partitions of code:
 * Comment
 
 ![Template Syntax Highlighting Preview](template_syntax_highlighting.png)
+
+Also it has preference page for syntax coloring.
+
+![Template Preference Page for Syntax Coloring Preview](template_preference.png)
 
 ### Error Representation
 
