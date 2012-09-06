@@ -1,1 +1,1 @@
-[Documentation page](https://github.com/amirsh/scala-ide-play2/wiki/Documentation)
+[Documentation page](Documentation)
