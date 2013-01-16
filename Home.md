@@ -2,7 +2,11 @@ Documentation of Play Support for Scala IDE.
 
 # Getting the plug-in
 
-Nightly builds are available from the update site at <http://download.scala-ide.org/play2/nightly-2.1-2.9/site/>, they are compatible with the nightly builds of Scala IDE 2.1.x for Scala 2.9.
+Nightly builds are made available from the Scala IDE download site. The update sites are:
+
+* for Scala IDE 2.1.x on Scala 2.9 and Eclipse 3.7 (Indigo): http://download.scala-ide.org/play2/nightly-2.1-2.9/site/
+* for Scala IDE 2.1.x on Scala 2.10 and Eclipse 3.7 (Indigo): http://download.scala-ide.org/play2/nightly-2.1-indigo-2.10/site/
+* for Scala IDE 2.1.x on Scala 2.10 and Eclipse 4.2 (Juno): http://download.scala-ide.org/play2/nightly-2.1-juno-2.10/site/
 
 # Route Editor
 
