@@ -1,4 +1,3 @@
-[**Home**](wiki/Home)
+[[Home]]
 
-* [Description](wiki/Home)
-* [Known Problems](wiki/Known-Problems)
+* [[Known Problems]]
