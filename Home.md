@@ -1,95 +1,25 @@
-Documentation of Play Support for Scala IDE.
+The Play2 plug-in for the Scala IDE provides first-class support for Play2 Route and Template files in Eclipse. In practice, what this means is that some of the features your are used to have in the Scala Editor (e.g., syntax highlighting, errors-as-you-type reporting, code completion, hyperlinking) are also available when editing Play2 files.
 
-# Getting the plug-in
+# Requirements
 
-Nightly builds are made available from the Scala IDE download site. The update sites are:
+* The Play2 plug-in for Scala IDE **supports only Play2 v2.1** (i.e., the latest Play2 stable release).
 
-* for Play 2.0.x:
-  * for Scala IDE 3.0.x on Scala 2.9 and Eclipse 3.7 (Indigo): http://download.scala-ide.org/play2/nightly_3.0-M_indigo_2.9-M/site/
-* for Play 2.1.x:
-  * for Scala IDE 3.0.x on Scala 2.10 and Eclipse 3.7 (Indigo): http://download.scala-ide.org/play2/nightly_3.0-M_indigo_2.10-M/site/
-  * for Scala IDE 3.0.x on Scala 2.10 and Eclipse 4.2 (Juno): http://download.scala-ide.org/play2/nightly_3.0-M_juno_2.10-M/site/
+# Installing the Play2 plug-in (Recommended)
 
-# Route Editor
+* Install the [Scala IDE 3.0 for Scala 2.10](http://scala-ide.org/download/current.html#300_release) (if you have any doubt, have a look at the [Scala IDE Getting Started guide](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)).
 
-## Features
-### Syntax Highlighting
+* The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE (yes, the one that you used just above). The Play2 plug-in is listed under the Scala IDE plugins group.
 
-Different Colors for
+FIXME: Add image here as soon as the plug-in is available in the ecosystem
 
-* HTTP method
-* URI static part
-* URI dynamic part
-* Action package part
-* Action class part
-* Action method name part
-* Action method arguments part
-* Comments
+# Installing the Play2 plug-in Nightly
 
-![Route Syntax Highlighting Preview](wiki/route_syntax_highlighting.png)
+Alternatively, if you like to stay on the cutting edge, you can install the nightly build of the Play2 plug-in.
 
-Also it has preference page for syntax coloring.
+* If you are using the Scala IDE 3.0 on Eclipse 3.7 (Indigo), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-3.0-e37/site/
 
-![Route Preference Page for Syntax Coloring Preview](wiki/route_preference.png)
+* If you are using the Scala IDE nightly on Eclipse 4.2 (Juno), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-nightly-e38/site/
 
-### Formatter
+# Features
 
-You can use ctrl+shift+f (command+shift+f) to format your route file.
-
-![Route Formatter Preview](wiki/route_formatter.png)
-
-You can modify the spaces between columns in the corresponding preference page.
-
-![Route Preference Page for Formatter Preview](wiki/route_preference_formatter.png)
-
-### Hyperlinking
-You can go to declaration of methods of the action part. It will be directed to the appropriate method, by getting the type of arguments.
-
-![Route Hyperlinking Preview](wiki/route_hyperlinking.png)
-
-# Template Editor
-
-## Features
-
-### Syntax Highlighting
-
-It provides different colors for these partitions of code:
-
-* HTML Tags: It provides different coloring for attributes, tag name, values, and string literals.
-* Scala Code: It provides different coloring for different tokens of scala.
-* Comment
-
-![Template Syntax Highlighting Preview](wiki/template_syntax_highlighting.png)
-
-Also it has preference page for syntax coloring.
-
-![Template Preference Page for Syntax Coloring Preview](wiki/template_preference.png)
-
-### Error Representation
-
-It shows compilation errors, in two levels.
-
-* Compiling from template file into scala file.
-
-![Template Error Template Preview](wiki/template_error_template.png)
-* Compiling result scala file.
-
-![Template Error Scala Preview](wiki/template_error_scala.png)
-
-### Text Hover
-
-Whenever you go over each scala element, it will show you the type of that.
-
-![Template Text Hover Preview](wiki/template_hover.png)
-
-### Hyperlinking
-
-You can hyperlink to elements of another scala file. Hyperlinking for elements of another template file or java file is not supported for the moment.
-
-![Template Hyperlinking Preview](wiki/template_hyperlinking.png)
-
-### Code Completion
-
-By using ctrl+space (command+space!) you can use code completion inside scala part of your code. You **cannot** use it rightly after '.' or '@'. So you have to enter at least one character of the desired method or class, in order to get the suggested ones.
-
-![Template Code Completion Preview](wiki/template_completion.png)
+Check our the [[Features]] page.

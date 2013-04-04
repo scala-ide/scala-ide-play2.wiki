@@ -1,2 +1,3 @@
 * [[Home]]
+* [[Features]]
 * [[Known Problems]]
