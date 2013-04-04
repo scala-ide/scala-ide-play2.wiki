@@ -23,3 +23,11 @@ Alternatively, if you like to stay on the cutting edge, you can install the nigh
 # Features
 
 Check our the [[Features]] page.
+
+# Report Issues
+
+Please, make sure to file tickets about issues you see [here](https://github.com/scala-ide/scala-ide-play2/issues)
+
+# Get Involved
+
+The Play2 plug-in could certainly use your help. Get involved now! Just [pick a ticket](https://github.com/scala-ide/scala-ide-play2/issues) you would like to work on, and drop us a note in the [scala-ide-dev Mailing List](https://groups.google.com/forum/#!topic/scala-ide-dev/). We'll be glad to have you in the Team!
