@@ -1,6 +1,6 @@
 Route files are responsible of translating HTTP request into Action.
 
-Below follows the set of features that are currently supported for the Route Editor.
+Below follows the set of features that are currently supported for Route files.
 
 # Syntax Highlighting
 
