@@ -29,7 +29,7 @@ You can use ``CTRL+SHIFT+F`` (``COMMAND+SHIFT+F`` on Mac OSX) to format your rou
 
 You can modify the spaces between columns in the corresponding preference page.
 
-![Route Preference Page for Formatter Preview](wiki/route_preference_formatter.png)
+![Route Preference Page for Formatter Preview](../wiki/route_preference_formatter.png)
 
 # Hyperlinking
 
