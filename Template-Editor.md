@@ -44,3 +44,11 @@ You can hyperlink to elements of another Scala source file (Hyperlinking for ele
 By using ``CTRL+SPACE`` (``COMMAND+SPACE`` on Mac OSX) you can get the usual code completion popup inside Scala fragments.
 
 ![Template Code Completion Preview](../wiki/template_completion.png)
+
+# Auto-indentation
+
+The template editor follows a very simple heuristic to automatically indent after a new-line character. By default, it indents to the previous line, except if there is an open parenthesis/brace on the current line, when it increases the indent by the tab size.
+
+You can control the tab size and the tab-vs-spaces setting in the `Editors -> Text Editors` Eclipse configuration.
+
+![Tab and spaces setup](../wiki/tabs-vs-spaces.png)
