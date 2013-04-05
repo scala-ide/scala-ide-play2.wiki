@@ -2,9 +2,9 @@ The Play2 plug-in provides first-class support for Play2 Route and Template file
 
 # Requirements
 
-* Play2 v2.1.
-* Scala 2.10 (any minor version - Play2 v2.1 only supports Scala 2.10), or Java 1.6+. 
-* Eclipse 3.7 (Indigo) or Eclipse 4.2 (Juno)
+* [Play2 v2.1](http://www.playframework.com/).
+* [Scala 2.10](http://www.scala-lang.org/downloads) (any minor version - Play2 v2.1 only supports Scala 2.10), or Java 1.5+. 
+* [Eclipse 3.7 (Indigo)](http://www.eclipse.org/downloads/packages/release/indigo/sr2) or [Eclipse 4.2 (Juno)](http://www.eclipse.org/downloads/).
 
 # Installing the Play2 plug-in (Recommended)
 
