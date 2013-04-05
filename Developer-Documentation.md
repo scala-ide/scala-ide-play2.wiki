@@ -12,7 +12,7 @@ In all cases, you need to bump the version number for the branch off which you r
 
 * check out the branch you want to build (`release/0.1.x`)
 * run the ``set-versions`` profile, i.e., 
-``mvn -DconsiderLocal=false -Pset-versions -Peclipse-indigo -Pscala-ide-stable -Dtycho.style=maven --non-recursive exec:java``
+```mvn -DconsiderLocal=false -Pset-versions -Peclipse-indigo -Pscala-ide-stable -Dtycho.style=maven --non-recursive exec:java```
   This step is needed for correct integration with the [Scala IDE ecosystem](https://github.com/scala-ide/ecosystem/wiki). By running this, the project's MANIFEST is updated and a strict version is set on the ``org.scala-ide.sdt.core`` bundle.
 * build by using the right 
   * profile
