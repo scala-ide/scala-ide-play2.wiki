@@ -3,3 +3,4 @@
     * [[Route Editor]]
     * [[Template Editor]]
 * [[Known Problems]]
+* [[How to build a release]]
