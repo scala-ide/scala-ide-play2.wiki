@@ -1,6 +1,6 @@
-A Play Scala template is a simple text file that contains small blocks of Scala code. Templates can generate any text-based format, such as HTML, XML or CSV.
+A Play2 Template is a simple text file that contains small blocks of Scala code. Templates can generate any text-based format, such as HTML, XML or CSV.
 
-Below follows the set of features that are currently supported for the Template Editor.
+Below follows the set of features that are currently supported for Template files.
 
 # Syntax Highlighting
 
