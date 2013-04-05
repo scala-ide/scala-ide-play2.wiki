@@ -12,7 +12,7 @@ Syntax Highlighting for:
 
 ![Template Syntax Highlighting Preview](../wiki/template_syntax_highlighting.png)
 
-Also it has preference page for syntax coloring.
+Also it has preference for Play2 Template custom keywords:
 
 ![Template Preference Page for Syntax Coloring Preview](../wiki/template_preference.png)
 
