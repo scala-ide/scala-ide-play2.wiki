@@ -1,3 +1,5 @@
 * [[Home]]
 * [[Features]]
+    * [[Route Editor]]
+    * [[Template Editor]]
 * [[Known Problems]]
