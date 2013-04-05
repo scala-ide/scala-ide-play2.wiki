@@ -23,6 +23,10 @@ Alternatively, if you like to stay on the cutting edge, you can install the nigh
 
 * If you are using the Scala IDE nightly on Eclipse 4.2 (Juno), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-nightly-e38/site/
 
+# Tutorial
+
+If you are new to Play2, or you have any doubt about what's the best configuration for Play2 development in Eclipse, make sure not to miss the [Setup and use Play framework 2.1 in Scala IDE 3.0](http://scala-ide.org/docs/tutorials/play/index.html) step-by-step guide.
+
 # Supported Features
 
 Check our the [[Features]] page.
