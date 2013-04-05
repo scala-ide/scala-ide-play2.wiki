@@ -1,12 +1,12 @@
 * User Documentation
-    * [Requirements](#requirements)
-    * [Install](#installing-the-play2-plug-in-recommended)
-    * [Tutorial](#tutorial)
+    * [Requirements](wiki#requirements)
+    * [Install](wiki#installing-the-play2-plug-in-recommended)
+    * [Tutorial](wiki#tutorial)
     * [[Features]]
         * [[Route Editor]]
         * [[Template Editor]]
     * [[Known Problems]]
-    * [Issue Tracker](#issue-tracker)
+    * [Issue Tracker](wiki#issue-tracker)
 * Developer Documentation
-    * [Get Involved](#issue-tracker)
+    * [Get Involved](wiki#issue-tracker)
     * [[How to build a release]]
