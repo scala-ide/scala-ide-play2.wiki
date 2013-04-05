@@ -1,4 +1,4 @@
-* [[Home]]
+* [[User Documentation]]
 * [[Features]]
     * [[Route Editor]]
     * [[Template Editor]]
