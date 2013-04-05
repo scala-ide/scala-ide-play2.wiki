@@ -6,7 +6,7 @@
         * [[Route Editor]]
         * [[Template Editor]]
     * [[Known Problems]]
-    * [Issue Tracker](wiki#issue-tracker)
+    * [Issue Tracker](wiki#report-issues)
 * Developer Documentation
-    * [Get Involved](wiki#issue-tracker)
+    * [Get Involved](wiki#get-involved)
     * [[How to build a release]]
