@@ -19,7 +19,7 @@ Syntax Highlighting for
 
 Also it has preference page for syntax coloring.
 
-![Route Preference Page for Syntax Coloring Preview](wiki/route_preference.png)
+![Route Preference Page for Syntax Coloring Preview](../wiki/route_preference.png)
 
 # Auto Formatting
 
