@@ -1,7 +1,3 @@
-If this is the first time you are cutting a release, please read first the [How to Build](https://github.com/scala-ide/scala-ide-play2#building) first.
-
-# How to build a release
-
 To build a release you need to change the version qualifier to `v` (a local build is tagged with `local` or `nightly`, if it's build by our Jenkins machine) and *sign* the plugin (if you have a certificate).
 
 Additionally, for a major or a minor release you need to branch and tag. For a micro release (like 0.1.2), you only need to tag.
