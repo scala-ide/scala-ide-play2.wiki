@@ -1,12 +1,15 @@
-The Play2 plug-in for the Scala IDE provides first-class support for Play2 Route and Template files in Eclipse. In practice, what this means is that some of the features your are used to have in the Scala Editor (e.g., syntax highlighting, errors-as-you-type reporting, code completion, hyperlinking) are also available when editing Play2 files.
+The Play2 plug-in provides first-class support for Play2 Route and Template files in Eclipse, _for both Java and Scala projects_. In practice, what this means is that some of the features your are used to have in the Scala or Java Editor (e.g., syntax highlighting, errors-as-you-type reporting, code completion, hyperlinking) are also available when editing Play2 files.
 
 # Requirements
 
-* The Play2 plug-in for Scala IDE **supports only Play2 v2.1** (i.e., the latest Play2 stable release).
+* Play2 v2.1.
+* Scala 2.10 (any minor version - Play2 v2.1 only supports Scala 2.10), or Java 1.6+. 
+* Eclipse 3.7 (Indigo) or Eclipse 4.2 (Juno)
 
 # Installing the Play2 plug-in (Recommended)
 
-* Install the [Scala IDE 3.0 for Scala 2.10](http://scala-ide.org/download/current.html#300_release) (if you have any doubt, have a look at the [Scala IDE Getting Started guide](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)).
+* Install the [Scala IDE 3.0 for Scala 2.10](http://scala-ide.org/download/current.html#300_release) (if you have any doubt, have a look at the [Scala IDE Getting Started guide](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)). 
+_Even if you plan on using Play2 from Java, installing the Scala IDE is a requirement_.
 
 * The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE (yes, the one that you used just above). The Play2 plug-in is listed under the Scala IDE plugins group.
 
@@ -20,13 +23,13 @@ Alternatively, if you like to stay on the cutting edge, you can install the nigh
 
 * If you are using the Scala IDE nightly on Eclipse 4.2 (Juno), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-nightly-e38/site/
 
-# Features
+# Supported Features
 
 Check our the [[Features]] page.
 
 # Report Issues
 
-Please, make sure to file tickets about issues you see [here](https://github.com/scala-ide/scala-ide-play2/issues)
+Please, make sure to file tickets for any issue you may experience in [the project's issue tracker](https://github.com/scala-ide/scala-ide-play2/issues).
 
 # Get Involved
 
