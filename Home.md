@@ -1,4 +1,4 @@
-The Play2 plug-in provides first-class support for Play2 Route and Template files in Eclipse, _for both Java and Scala projects_. In practice, what this means is that some of the features your are used to have in the Scala or Java Editor (e.g., syntax highlighting, errors-as-you-type reporting, code completion, hyperlinking) are also available when editing Play2 files.
+The Play2 plug-in provides first-class support for Play2 Route and Template files in Eclipse, _for both Java and Scala projects_. In practice, what this means is that some of the features your are used to having in the Scala or Java Editor (e.g., syntax highlighting, errors-as-you-type reporting, code completion, hyperlinking) are also available when editing Play2 files.
 
 # Requirements
 
