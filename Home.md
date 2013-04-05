@@ -15,7 +15,7 @@ _Even if you plan on using Play2 from Java, installing the Scala IDE is a requir
 
 FIXME: Add image here as soon as the plug-in is available in the ecosystem
 
-# Installing the Play2 plug-in Nightly
+# Installing the Play2 plug-in Nightly (Advanced - only for real Hackers)
 
 Alternatively, if you like to stay on the cutting edge, you can install the nightly build of the Play2 plug-in.
 
