@@ -33,8 +33,6 @@ You can modify the spaces between columns in the corresponding preference page.
 
 # Hyperlinking
 
-(This currently only works for Java methods. Hyperlinking for methods defined in Scala sources is on the pipeline, you can track progress on this issue [here](https://github.com/scala-ide/scala-ide-play2/issues/3))
-
-You can go to declaration of methods of the action part. It will be directed to the appropriate method, by getting the type of arguments.
+Using `Ctrl/Cmd+Click`, the hyperlink support allows to open the declaration of action methods. It will be directed to the appropriate controller method, by matching the argument types.
 
 ![Route Hyperlinking Preview](../wiki/route_hyperlinking.png)
