@@ -36,3 +36,5 @@ You can modify the spaces between columns in the corresponding preference page.
 Using `Ctrl/Cmd+Click`, the hyperlink support allows to open the declaration of action methods. It will be directed to the appropriate controller method, by matching the argument types.
 
 ![Route Hyperlinking Preview](../wiki/route_hyperlinking.png)
+
+_Support for Scala controller is available in the nightly builds, and will be part of 0.2.0._
