@@ -39,6 +39,13 @@ Using `Ctrl/Cmd+Click`, the hyperlink support allows to open the declaration of 
 
 _Hyperlinking to Scala methods is available in the nightly builds, and will be part of 0.2.0._
 
+# Completion
+
+Each section of a route entry has appropriate completion proposals. Just hit `Ctrl-Space` or `CMD-Space` to trigger completion. Note that the controller method completion only shows methods that return `Action` or `Result`, to minimize the noise.
+
+![Route completion](../wiki/routes_completion_url.png)
+
+
 # Quick Assist to "add route entry"
 
 This feature allows to quickly add a route entry to an existing controller method, either in Java or Scala. To trigger the quick assist, press `Ctrl-1` (or `CMD-1` on Mac OS) while the caret is on a method definition. If the method definition returns an `Action` (or `Result` for Java), you should see a menu offering to add an entry to any route file in the project.
