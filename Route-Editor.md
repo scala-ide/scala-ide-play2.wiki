@@ -38,3 +38,8 @@ Using `Ctrl/Cmd+Click`, the hyperlink support allows to open the declaration of 
 ![Route Hyperlinking Preview](../wiki/route_hyperlinking.png)
 
 _Support for Scala controller is available in the nightly builds, and will be part of 0.2.0._
+
+# Quick Assist to "add route entry"
+
+This feature allows to quickly add a route entry to an existing controller method, either in Java or Scala. To trigger the quick assist, press `Ctrl-1` (or `CMD-1` on Mac OS) while the caret is on a method definition. If the method definition returns an `Action` (or `Result` for Java), you should see a menu offering to add an entry to any route file in the project.
+
