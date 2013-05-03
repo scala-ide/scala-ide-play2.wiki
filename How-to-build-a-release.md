@@ -21,6 +21,7 @@ mvn -Dtycho.localArtifacts=ignore -Pset-versions -Peclipse-indigo,scala-ide-stab
 mvn -Dtycho.localArtifacts=ignore \
     -P scala-ide-stable \
     -P eclipse-indigo \
+    -P scala-2.10.x \
     -Dversion.tag='v' \
     -Djarsigner.storepass=.. \
     -Djarsigner.keypass=.. \
