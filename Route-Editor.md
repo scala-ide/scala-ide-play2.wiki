@@ -22,6 +22,8 @@ You can modify the spaces between columns in the corresponding preference page.
 
 Each section of a route entry has appropriate completion proposals. Just hit `Ctrl-Space` or `CMD-Space` to trigger completion.
 
+Note that the completion text replaces the characters following the caret position until the end of the word (this working mode is also known as _completion overwrites_).
+
 #### HTTP Methods completion
 
 ![Route HTTP completion](../wiki/routes_completion_http.png)
