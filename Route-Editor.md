@@ -41,10 +41,21 @@ _Hyperlinking to Scala methods is available in the nightly builds, and will be p
 
 # Completion
 
-Each section of a route entry has appropriate completion proposals. Just hit `Ctrl-Space` or `CMD-Space` to trigger completion. Note that the controller method completion only shows methods that return `Action` or `Result`, to minimize the noise.
+Each section of a route entry has appropriate completion proposals. Just hit `Ctrl-Space` or `CMD-Space` to trigger completion.
 
-![Route completion](../wiki/routes_completion_url.png)
+#### HTTP Methods completion
 
+![Route HTTP completion](../wiki/routes_completion_http.png)
+
+#### URI completion
+
+![Route URI completion](../wiki/routes_completion_url.png)
+
+#### Controller's methods completion
+
+![Route Action completion](../wiki/routes_completion_action.png)
+
+Note that the controller method completion only shows methods that return `Action` or `Result`, to minimize the noise.
 
 # Quick Assist to "add route entry"
 
