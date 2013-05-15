@@ -76,5 +76,8 @@ Also it has preference page for syntax coloring.
 
 # URI Refactoring
 
-The route editor supports in place renaming of sections of URIs.
+The route editor supports in-place renaming of sections of URIs.
 
+It is activated by selecting the part of the uri to modify, and using the `Refactoring>Rename` action in the context menu, or the key shortcut `Alt+Shift+R`. The refactoring support searches of all the URIs with the equivalent subpath, and allows to update them all at once.
+
+![Route Preference Page for Syntax Coloring Preview](../wiki/routes_refactor_url.png)
