@@ -7,6 +7,7 @@ Below follows the set of features that are currently supported for Route files.
 * [Hyperlinking](Route-Editor#hyperlinking)
 * [Quick Assist to "add route entry"](Route-Editor#quick-assist-to-add-route-entry)
 * [Syntax Highlighting](Route-Editor#syntax-highlighting)
+* [URI Refactoring](Route-Editor#uri-refactoring)
 
 # Auto Formatting
 
@@ -72,3 +73,8 @@ Syntax Highlighting for
 Also it has preference page for syntax coloring.
 
 ![Route Preference Page for Syntax Coloring Preview](../wiki/route_preference.png)
+
+# URI Refactoring
+
+The route editor supports in place renaming of sections of URIs.
+
