@@ -1,6 +1,6 @@
 * User Documentation
-    * [[Home#Requirements]]
-    * [Install](wiki#installing-the-play2-plug-in-recommended)
+    * [Requirements][Home#Requirements]
+    * [Install][Home#installing-the-play2-plug-in-recommended
     * [Tutorial](wiki#tutorial)
     * [[Features]]
         * [[Route Editor]]
