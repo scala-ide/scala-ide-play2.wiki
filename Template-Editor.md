@@ -9,7 +9,7 @@ Below follows the set of features that are currently supported for Template file
   * Hyperlinking
   * Syntax Highlighting
   * Text Hover
-* HTML Editing (*as of Play2 plug-in 0.4.0*)
+* HTML Editing (_as of Play2 plug-in 0.4.0_)
   * Anchor-tag Hyperlinking
   * Code Folding
   * Content Outlines and Quick Outlines
