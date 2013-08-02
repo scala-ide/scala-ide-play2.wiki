@@ -3,20 +3,22 @@ A Play2 Template is a simple text file that contains small blocks of Scala code.
 Below follows the set of features that are currently supported for Template files.
 
 * Scala Editing
-  * [As-you-type Error Reporting](Template-Editor#Scala-Features#as-you-type-error-reporting)
-  * [Auto Indentation](Template-Editor#Scala-Features#auto-indentation)
-  * [Completion Proposals](Template-Editor#Scala-Features#completion-proposals)
-  * [Hyperlinking](Template-Editor#Scala-Features#hyperlinking)
-  * [Syntax Highlighting](Template-Editor#Scala-Features#syntax-highlighting)
-  * [Text Hover](Template-Editor#Scala-Features#text-hover)
-* HTML Editing
-  * [Anchor-tag Hyperlinking](Template-Editor#HTML-Features#anchor-tag-hyperlinking)
-  * [Code Folding](Template-Editor#HTML-Features#code-folding)
-  * [Content Outlines and Quick Outlines](Template-Editor#HTML-Features#Content-Outlines-and-Quick-Outlines)
-  * [Completion Proposals](Template-Editor#HTML-Features#completion-proposals)
-  * [Javascript and CSS Syntax Highlighting](Template-Editor#HTML-Features#javascript-and-css-syntax-highlighting)
-  * [Matching Tag Navigation and Highlighting](Template-Editor#HTML-Features#matching-tag-navigation-and-highlighting)
-  * [Text Hovering](Template-Editor#HTML-Features#text-hovering)
+  * As-you-type Error Reporting
+  * Auto Indentation
+  * Completion Proposals
+  * Hyperlinking
+  * Syntax Highlighting
+  * Text Hover
+* HTML Editing (*as of Play2 plug-in 0.4.0*)
+  * Anchor-tag Hyperlinking
+  * Code Folding
+  * Content Outlines and Quick Outlines
+  * Completion Proposals
+  * Javascript and CSS Syntax Highlighting
+  * Matching Tag Navigation and Highlighting
+  * Text Hovering
+  
+A more detailed overview of the above features follow below.
 
 # Scala Features
 #### As-you-type Error Reporting
