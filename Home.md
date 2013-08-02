@@ -11,7 +11,7 @@ The Play2 plug-in provides first-class support for Play2 Route and Template file
 * **Eclipse WTP**: As of version 0.4.0, the Play2 plug-in depends on the [Eclipse Web Tools Platform (WTP) Project](http://www.eclipse.org/webtools/). There are two ways in which the Eclipse WTP Project can be installed:
   * **Automatically**: when installing the Play2 plug-in through one of the update-sites detailed below, check the box `Contact all update sites during install to find required software` as seen in the screenshot below.
   
-      ![Automatic WTP Installation](wtp_install_option1.png)
+      ![Automatic WTP Installation](https://raw.github.com/wiki/scala-ide/scala-ide-play2/wtp_install_option1.png)
     
   * **Manually**: Eclipse WTP can be manually installed using an update-site specific to your version of Eclipse.
       + If using Eclipse 3.7 (Indigo), use: http://download.eclipse.org/webtools/repository/indigo/.
