@@ -32,9 +32,12 @@ FIXME: Add image here as soon as the plug-in is available in the ecosystem
 
 Alternatively, if you like to stay on the cutting edge, you can install the nightly build of the Play2 plug-in.
 
+* If you are using the Scala IDE nightly on Eclipse 4.2 (Juno/Kepler), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-nightly-e38/site/
+
+* A 2.11 version that works with the Scala nightly is available here: http://download.scala-ide.org/play2/2.11.x/nightly-scala-ide-nightly-e44/site/
+
 * If you are using the Scala IDE 3.0 on Eclipse 3.7 (Indigo), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-3.0-e37/site/
 
-* If you are using the Scala IDE nightly on Eclipse 4.2 (Juno), then you should use the following update-site: http://scala-ide.dreamhosters.com/play2/nightly-scala-ide-nightly-e38/site/
 
 # Tutorial
 
