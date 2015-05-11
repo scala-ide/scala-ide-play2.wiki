@@ -24,7 +24,7 @@ This plugin provides Eclipse supports for Play 2.3.x projects. However, it shoul
 
 * Install the Scala IDE. _Even if you plan on using Play2 from Java, installing the Scala IDE is a requirement_.
 
-* The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE (yes, the one that you used just above). The Play2 plug-in is listed under the Scala IDE plugins group.
+* The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE. The Play2 plug-in is listed under the *Scala IDE plugins* group.
 
 # Installing the Play2 plug-in nightly
 
