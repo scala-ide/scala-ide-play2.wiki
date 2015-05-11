@@ -2,7 +2,12 @@ The Play2 plug-in provides first-class support for Play2 Route and Template file
 
 # Requirements
 
-* [Scala IDE 4.x](http://scala-ide.org/download/sdk.html).
+* [Scala IDE 4.x](http://scala-ide.org/download/sdk.html)
+* [Play 2.x](https://playframework.com/)
+
+# Supported Play versions
+
+This plugin provides Eclipse supports for Play 2.3.x projects. However, this plug-in should work also with older versions.
 
 # Dependencies
 
