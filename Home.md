@@ -26,8 +26,6 @@ This plugin provides Eclipse supports for Play 2.3.x projects. However, it shoul
 
 * The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE (yes, the one that you used just above). The Play2 plug-in is listed under the Scala IDE plugins group.
 
-    ![Automatic WTP Installation](https://raw.github.com/wiki/scala-ide/scala-ide-play2/wtp_install_option1.png)
-
 # Installing the Play2 plug-in nightly
 
 Alternatively, if you like to stay on the cutting edge, you can install the nightly build of the Play2 plug-in using the following update-site: http://download.scala-ide.org/play2/2.11.x/nightly-scala-ide-nightly-e44/site/
