@@ -20,16 +20,19 @@ This plugin provides Eclipse supports for both Play 2.4.x and Play 2.3.x project
       + For Eclipse 4.4 (Luna), use:  http://download.eclipse.org/webtools/repository/luna.
 
 
-# Installing the Play2 plug-in (stable)
+# Installing the Play2 plug-in
 
-* Install the Scala IDE. _Even if you plan on using Play2 from Java, installing the Scala IDE is a requirement_.
+## Stable
+
+* Install the Scala IDE. _Even if you plan on using Play2 from Java, installing the Scala IDE is required_.
 
 * The latest stable release of the Play2 plug-in can be installed via **the same** update-site that you used to install the Scala IDE. The Play2 plug-in is listed under the *Scala IDE plugins* group.
 
-# Installing the Play2 plug-in nightly
+## Nightly
 
-Alternatively, if you like to stay on the cutting edge, you can install the nightly build of the Play2 plug-in using the following update-site: http://download.scala-ide.org/play2/2.11.x/nightly-scala-ide-nightly-e44/site/
+To install the nightly build of the Play2 plug-in use the following update-site: http://download.scala-ide.org/play2/2.11.x/nightly-scala-ide-nightly-e44/site/ 
 
+Note that it is important to install a nightly, published on the same day, for both the Scala IDE and the Play2 plug-in. Otherwise, your installation may show instability because of possible binary incompatibilities. The update-site for the Scala IDE nightly can be found [here](http://scala-ide.org/download/nightly.html).
 # Tutorial
 
 If you are new to Play2, read the [Play Eclipse setup guide](https://www.playframework.com/documentation/2.3.x/IDE#Eclipse).
