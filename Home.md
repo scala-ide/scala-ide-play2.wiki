@@ -7,7 +7,7 @@ The Play2 plug-in provides first-class support for Play2 Route and Template file
 
 # Supported Play versions
 
-This plugin provides Eclipse supports for Play 2.3.x projects. However, it should also work with older Play releases.
+This plugin provides Eclipse supports for both Play 2.4.x and Play 2.3.x projects, but it should also work fine with older Play releases.
 
 # Dependencies
 
