@@ -35,7 +35,7 @@ To install the nightly build of the Play2 plug-in use the following update-site:
 Note that it is important to install a nightly, published on the same day, for both the Scala IDE and the Play2 plug-in. Otherwise, your installation may show instability because of possible binary incompatibilities. The update-site for the Scala IDE nightly can be found [here](http://scala-ide.org/download/nightly.html).
 # Tutorial
 
-If you are new to Play2, read the [Play Eclipse setup guide](https://www.playframework.com/documentation/2.3.x/IDE#Eclipse).
+If you are new to Play2, read the [Play Eclipse setup guide](https://www.playframework.com/documentation/2.4.x/IDE#Eclipse).
 
 # Supported Features
 
