@@ -8,6 +8,6 @@
     * [[Known Problems]]
     * [Issue Tracker](wiki#report-issues)
 * Developer Documentation
-    * [Get Involved](wiki#get-involved)
+    * [Get Involved](#get-involved)
     * [[Development Environment]]
     * [[How to build a release]]
