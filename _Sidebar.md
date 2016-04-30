@@ -1,5 +1,5 @@
 * User Documentation
-    * [Requirements](wiki#Requirements)
+    * [Requirements](#Requirements)
     * [Install](wiki#installing-the-play2-plug-in-recommended)
     * [Tutorial](wiki#tutorial)
     * [[Features]]
